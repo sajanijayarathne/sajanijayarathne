@@ -1,4 +1,4 @@
-# Hi, I'm Sajani Jayarathna 👋
+# Hi, I'm Sajani Jayarathne 👋
 
 ### Management & IT Undergraduate | Technology Enthusiast
 
